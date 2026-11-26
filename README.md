@@ -21,6 +21,7 @@ jadwal belajar
 - HTML5
 - CSS3 (Flexbox dan media query)
 - Git dan GitHub
+- Microsoft Word (Document editing)
 
 ## Tautan
 
